@@ -1,0 +1,11 @@
+# Local recovery material stays off Git.
+*.plist
+*.json
+*.lock
+*.new
+*.log
+local.psd1
+efi/build/
+__pycache__/
+core
+core.*
